@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="ntype" attr.type="string"/>
+<key id="d0" for="node" attr.name="name" attr.type="string"/>
+<graph edgedefault="directed"><node id="b3243">
+  <data key="d0">aaeR</data>
+  <data key="d1">TF</data>
+</node>
+<node id="b3242">
+  <data key="d0">aaeX</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b3255">
+  <data key="d0">accB</data>
+  <data key="d1">TF</data>
+</node>
+<node id="b0464">
+  <data key="d0">acrR</data>
+  <data key="d1">TF</data>
+</node>
+<node id="b1530">
+  <data key="d0">marR</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b4063">
+  <data key="d0">soxR</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b4062">
+  <data key="d0">soxS</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b2213">
+  <data key="d0">ada</data>
+  <data key="d1">TF</data>
+</node>
+<node id="b4187">
+  <data key="d0">aidB</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b2068">
+  <data key="d0">alkA</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b4116">
+  <data key="d0">adiY</data>
+  <data key="d1">TF</data>
+</node>
+<node id="b3517">
+  <data key="d0">gadA</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b1493">
+  <data key="d0">gadB</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b3212">
+  <data key="d0">gltB</data>
+  <data key="d1">TG</data>
+</node>
+<node id="b3131">
+  <data key="d0">agaR</data>
+  <data key="d1">TF</data>
+</node>
+<node id="b3132">
+  <data key="d0">kbaZ</data>
+  <data key="d1">TG</data>
+</node>
+<edge source="b3243" target="b3242"/>
+<edge source="b3255" target="b3255"/>
+<edge source="b0464" target="b1530"/>
+<edge source="b0464" target="b4063"/>
+<edge source="b0464" target="b4062"/>
+<edge source="b2213" target="b4187"/>
+<edge source="b2213" target="b2068"/>
+<edge source="b2213" target="b2213"/>
+<edge source="b2213" target="b4062"/>
+<edge source="b4116" target="b3517"/>
+<edge source="b4116" target="b1493"/>
+<edge source="b4116" target="b3212"/>
+<edge source="b3131" target="b3132"/>
+</graph></graphml>
